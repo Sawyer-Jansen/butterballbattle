@@ -1,0 +1,53 @@
+name: Butterball Battle
+version: "1.0.0"
+slug: butterball
+description: Reads the tracker from Traccar, locks the game data, and updates the leaderboard website.
+arch:
+  - aarch64
+  - amd64
+init: false
+startup: application
+boot: auto
+map:
+  - type: addon_config
+    read_only: false
+options:
+  test_mode: true
+  traccar_url: ""
+  traccar_token: ""
+  device: ""
+  github_repo: ""
+  github_token: ""
+  players: []
+  penalties: []
+  season_start: "2027-11-01 18:00"
+  season_end: "2027-11-21 18:00"
+  timezone: America/Denver
+  getaway_minutes: 60
+  confirm_minutes: 3
+  banquet: Early December, date to be announced
+  rules_link: ""
+  donation_link: ""
+schema:
+  test_mode: bool
+  traccar_url: str?
+  traccar_token: password
+  device: str?
+  github_repo: str
+  github_token: password
+  players:
+    - zone: str
+      name: str
+  penalties:
+    - name: str
+      minutes: int(1,)
+      reason: str
+      when: str
+  season_start: str
+  season_end: str
+  timezone: str
+  getaway_minutes: int(0,1440)
+  confirm_minutes: int(1,120)
+  banquet: str?
+  rules_link: str?
+  donation_link: str?

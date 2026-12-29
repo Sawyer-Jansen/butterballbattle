@@ -1,0 +1,40 @@
+configuration:
+  test_mode:
+    name: Test mode
+    description: On = a 7-day practice game that starts now, with a 2-minute getaway window. Off = the real season. The two games are kept apart.
+  traccar_url:
+    name: Traccar address
+    description: Leave empty to find it automatically. Otherwise type it like http://192.168.1.50:8082
+  traccar_token:
+    name: Traccar token
+  device:
+    name: Tracker name in Traccar
+    description: Leave empty if Traccar has only one device.
+  github_repo:
+    name: GitHub repository
+    description: Your username, a slash, and the repository name, like yourname/butterball
+  github_token:
+    name: GitHub token
+    description: A fine-grained token for this one repository, with Contents set to read and write.
+  players:
+    name: Players
+    description: The Traccar zone name, and the family name to show. In test mode, you can leave this empty to use every zone.
+  penalties:
+    name: Penalties
+    description: The name as shown on the leaderboard, minutes to remove, the reason, and the time, like 2027-11-05 09:00
+  season_start:
+    name: Season start
+  season_end:
+    name: Season end
+  timezone:
+    name: Time zone
+  getaway_minutes:
+    name: Getaway window (minutes)
+  confirm_minutes:
+    name: Minutes in a new place before it counts
+  banquet:
+    name: Banquet date text
+  rules_link:
+    name: Link to the rules and sign-up form
+  donation_link:
+    name: Link for donations
